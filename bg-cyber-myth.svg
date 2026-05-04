@@ -1,0 +1,60 @@
+﻿<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#05060A"/>
+  <g opacity="0.9">
+    <circle cx="1210" cy="230" r="240" fill="url(#glow1)"/>
+    <circle cx="340" cy="910" r="320" fill="url(#glow2)"/>
+  </g>
+  <g opacity="0.18" stroke="#FF4D5A" stroke-width="2">
+    <path d="M1018 214C1129 192 1230 251 1286 338C1333 411 1329 520 1265 582C1208 637 1105 662 1017 627C945 599 896 536 893 458C889 360 923 285 1018 214Z"/>
+    <path d="M1078 288C1165 269 1244 311 1281 383C1312 443 1296 521 1238 562C1185 598 1098 607 1036 572C980 540 951 480 961 417C970 359 1009 309 1078 288Z"/>
+    <path d="M235 910C307 846 368 794 442 755C510 718 602 708 668 745C736 782 764 867 746 944C727 1027 669 1096 594 1123C493 1159 373 1147 288 1092C229 1054 197 987 235 910Z"/>
+  </g>
+  <g opacity="0.95">
+    <path d="M958 244C1031 186 1120 169 1198 191C1278 214 1338 279 1365 357C1382 409 1377 473 1349 526C1315 590 1252 641 1174 672C1118 695 1058 699 1007 684C940 664 893 616 875 554C860 503 864 447 886 395C901 358 929 318 958 244Z" fill="url(#dragonBody)" fill-opacity="0.26"/>
+    <path d="M930 318C961 282 1001 249 1050 232C1097 216 1158 215 1194 243C1217 261 1226 292 1216 322C1203 359 1160 383 1120 392C1084 399 1042 395 1008 414C973 433 954 468 929 497C906 523 872 544 840 531C809 518 798 477 808 444C821 399 873 376 905 345C915 335 923 327 930 318Z" fill="url(#dragonSpine)" fill-opacity="0.38"/>
+    <path d="M1136 233C1172 190 1219 164 1264 160C1301 157 1342 175 1359 209C1372 236 1368 272 1350 297C1327 330 1280 349 1239 352C1203 354 1165 347 1142 320C1121 296 1118 255 1136 233Z" fill="url(#dragonHead)" fill-opacity="0.32"/>
+    <path d="M1273 177L1338 117L1322 200L1386 223L1306 252L1265 327L1248 244L1175 213L1251 204L1273 177Z" fill="#FF6A4D" fill-opacity="0.46"/>
+    <path d="M371 920C407 835 473 764 551 728C636 689 744 695 806 756C861 810 878 892 859 971C841 1048 784 1119 712 1160C652 1193 578 1204 516 1173C470 1150 434 1110 406 1063C384 1028 355 983 371 920Z" fill="url(#ninjaBody)" fill-opacity="0.24"/>
+    <path d="M533 761C577 733 635 722 680 747C716 767 737 808 736 849C734 894 705 934 665 954C616 977 556 972 514 939C477 910 454 860 465 815C474 791 497 775 533 761Z" fill="url(#mask)" fill-opacity="0.34"/>
+    <path d="M472 1006C534 951 607 907 687 879C719 868 755 858 788 870C828 885 854 928 851 970C847 1024 806 1070 759 1090C695 1116 619 1107 555 1098C510 1091 463 1074 438 1035C432 1025 431 1014 472 1006Z" fill="url(#blade)" fill-opacity="0.26"/>
+  </g>
+  <g opacity="0.25" stroke="#FF6A4D" stroke-width="1.5">
+    <path d="M850 634L1336 154"/>
+    <path d="M798 747L1362 212"/>
+    <path d="M471 1087L791 872"/>
+  </g>
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1210 230) rotate(90) scale(240)">
+      <stop stop-color="#FF3347" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#FF3347" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 910) rotate(90) scale(320)">
+      <stop stop-color="#FF7338" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FF7338" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dragonBody" x1="889" y1="233" x2="1365" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4D5A"/>
+      <stop offset="1" stop-color="#FF7A45"/>
+    </linearGradient>
+    <linearGradient id="dragonSpine" x1="808" y1="232" x2="1218" y2="531" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A66"/>
+      <stop offset="1" stop-color="#FF3A46"/>
+    </linearGradient>
+    <linearGradient id="dragonHead" x1="1128" y1="159" x2="1360" y2="349" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB08A"/>
+      <stop offset="1" stop-color="#FF4343"/>
+    </linearGradient>
+    <linearGradient id="ninjaBody" x1="370" y1="706" x2="861" y2="1173" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3A46"/>
+      <stop offset="1" stop-color="#C21E3A"/>
+    </linearGradient>
+    <linearGradient id="mask" x1="466" y1="726" x2="736" y2="959" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9268"/>
+      <stop offset="1" stop-color="#FF4458"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="438" y1="867" x2="851" y2="1099" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD1C5"/>
+      <stop offset="1" stop-color="#FF6A4D"/>
+    </linearGradient>
+  </defs>
+</svg>

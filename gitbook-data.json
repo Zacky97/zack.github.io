@@ -1,0 +1,522 @@
+﻿{
+    "generatedAt":  "2026-05-03T22:21:53",
+    "categories":  [
+                       {
+                           "Title":  "Attacking Active Directory and Windows Services",
+                           "FileName":  "attacking-active-directory-and-windows-services.html",
+                           "RootPath":  "/red-team-book",
+                           "Description":  "",
+                           "Count":  10
+                       },
+                       {
+                           "Title":  "Attacking common services",
+                           "FileName":  "attacking-common-services.html",
+                           "RootPath":  "/red-team-book/attacking-common-services",
+                           "Description":  "To be successful at attacking a service, we need to know its purpose, how to interact with it, what tools we can use, and what we can do with it. This section will focus on common services and how we",
+                           "Count":  10
+                       },
+                       {
+                           "Title":  "Enumerating Windows",
+                           "FileName":  "enumerating-windows.html",
+                           "RootPath":  "/red-team-book/enumerating-windows",
+                           "Description":  "Enumerating Security Controls",
+                           "Count":  8
+                       },
+                       {
+                           "Title":  "File transfers",
+                           "FileName":  "file-transfers.html",
+                           "RootPath":  "/red-team-book/file-transfers",
+                           "Description":  "In this module you\u0027ll find different methods about file transfers.",
+                           "Count":  2
+                       },
+                       {
+                           "Title":  "Pivoting",
+                           "FileName":  "pivoting.html",
+                           "RootPath":  "/red-team-book/pivoting",
+                           "Description":  "Italian page",
+                           "Count":  6
+                       },
+                       {
+                           "Title":  "Web App Attack",
+                           "FileName":  "web-app-attack.html",
+                           "RootPath":  "/red-team-book/web-app-attack",
+                           "Description":  "",
+                           "Count":  7
+                       }
+                   ],
+    "articles":  [
+                     {
+                         "Title":  "Password Attack Linux",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Hunting for credentials is one of the first steps once we have access to the system.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/password-attack-linux",
+                         "LocalFile":  "articles/attacking-common-services-password-attack-linux.html",
+                         "LastMod":  "2025-09-29T14:41:48.450Z",
+                         "LastModPretty":  "29 set 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Enumerating Defender and others",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "Articolo della raccolta Enumerating Windows.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/enumerating-defender-and-others",
+                         "LocalFile":  "articles/enumerating-windows-enumerating-defender-and-others.html",
+                         "LastMod":  "2025-09-29T13:02:54.346Z",
+                         "LastModPretty":  "29 set 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "File Upload",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/file-upload",
+                         "LocalFile":  "articles/web-app-attack-file-upload.html",
+                         "LastMod":  "2025-08-22T15:55:13.443Z",
+                         "LastModPretty":  "22 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Attacking SMB",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/attacking-smb",
+                         "LocalFile":  "articles/attacking-common-services-attacking-smb.html",
+                         "LastMod":  "2025-08-22T15:49:57.263Z",
+                         "LastModPretty":  "22 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "SqlMap",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/sqlmap",
+                         "LocalFile":  "articles/web-app-attack-sqlmap.html",
+                         "LastMod":  "2025-08-19T09:17:58.426Z",
+                         "LastModPretty":  "19 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Windows AlternateAuthentication",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/windows-alternateauthentication",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-windows-alternateauthentication.html",
+                         "LastMod":  "2025-08-14T07:04:40.250Z",
+                         "LastModPretty":  "14 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Windows Lateral Movement",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/windows-lateral-movement",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-windows-lateral-movement.html",
+                         "LastMod":  "2025-08-12T07:20:51.799Z",
+                         "LastModPretty":  "12 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Bloodhound",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "How to set up bloodhound",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/bloodhound",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-bloodhound.html",
+                         "LastMod":  "2025-08-11T07:02:24.818Z",
+                         "LastModPretty":  "11 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Enumerating Active Directory",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/enumerating-active-directory",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-enumerating-active-directory.html",
+                         "LastMod":  "2025-08-07T08:29:07.887Z",
+                         "LastModPretty":  "07 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Credential Hunting",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "Articolo della raccolta Enumerating Windows.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/credential-hunting",
+                         "LocalFile":  "articles/enumerating-windows-credential-hunting.html",
+                         "LastMod":  "2025-08-05T10:37:26.444Z",
+                         "LastModPretty":  "05 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "LDAP Pass-back Attack",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/ldap-pass-back-attack",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-ldap-pass-back-attack.html",
+                         "LastMod":  "2025-08-03T16:11:52.318Z",
+                         "LastModPretty":  "03 ago 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "API",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/api",
+                         "LocalFile":  "articles/web-app-attack-api.html",
+                         "LastMod":  "2025-07-14T15:50:23.249Z",
+                         "LastModPretty":  "14 lug 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "How to exploit race conditions",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/how-to-exploit-race-conditions",
+                         "LocalFile":  "articles/web-app-attack-how-to-exploit-race-conditions.html",
+                         "LastMod":  "2025-07-03T14:01:47.454Z",
+                         "LastModPretty":  "03 lug 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Web App enumeration",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/web-app-enumeration",
+                         "LocalFile":  "articles/web-app-attack-web-app-enumeration.html",
+                         "LastMod":  "2025-06-27T07:53:40.145Z",
+                         "LastModPretty":  "27 giu 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Local File Disclosure and Content Discovery",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/local-file-disclosure-and-content-discovery",
+                         "LocalFile":  "articles/web-app-attack-local-file-disclosure-and-content-discovery.html",
+                         "LastMod":  "2025-06-03T13:22:10.011Z",
+                         "LastModPretty":  "03 giu 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Bypassing Basic Authentication",
+                         "Category":  "Web App Attack",
+                         "CategoryFile":  "web-app-attack.html",
+                         "Description":  "Articolo della raccolta Web App Attack.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/web-app-attack/bypassing-basic-authentication",
+                         "LocalFile":  "articles/web-app-attack-bypassing-basic-authentication.html",
+                         "LastMod":  "2025-05-26T09:32:05.487Z",
+                         "LastModPretty":  "26 mag 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Password Attack Windows",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/password-attack-windows",
+                         "LocalFile":  "articles/attacking-common-services-password-attack-windows.html",
+                         "LastMod":  "2025-05-13T11:05:15.652Z",
+                         "LastModPretty":  "13 mag 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "PTH Linux",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/pass-the-hash/pth-linux",
+                         "LocalFile":  "articles/attacking-common-services-pth-linux.html",
+                         "LastMod":  "2025-05-01T12:56:51.135Z",
+                         "LastModPretty":  "01 mag 2025",
+                         "Subcategory":  "Pass the Hash"
+                     },
+                     {
+                         "Title":  "PTH Windows",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/pass-the-hash/pth-windows",
+                         "LocalFile":  "articles/attacking-common-services-pth-windows.html",
+                         "LastMod":  "2025-04-28T08:19:54.534Z",
+                         "LastModPretty":  "28 apr 2025",
+                         "Subcategory":  "Pass the Hash"
+                     },
+                     {
+                         "Title":  "Pass the Hash",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/pass-the-hash",
+                         "LocalFile":  "articles/attacking-common-services-pass-the-hash.html",
+                         "LastMod":  "2025-04-26T15:01:06.199Z",
+                         "LastModPretty":  "26 apr 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Attacking SQL",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/attacking-sql",
+                         "LocalFile":  "articles/attacking-common-services-attacking-sql.html",
+                         "LastMod":  "2025-04-10T20:28:38.599Z",
+                         "LastModPretty":  "10 apr 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Attacking Email Server",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/attacking-email-server",
+                         "LocalFile":  "articles/attacking-common-services-attacking-email-server.html",
+                         "LastMod":  "2025-04-10T16:13:01.481Z",
+                         "LastModPretty":  "10 apr 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Attacking DNS",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/attacking-dns",
+                         "LocalFile":  "articles/attacking-common-services-attacking-dns.html",
+                         "LastMod":  "2025-04-04T06:44:17.490Z",
+                         "LastModPretty":  "04 apr 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Attacking RDP",
+                         "Category":  "Attacking common services",
+                         "CategoryFile":  "attacking-common-services.html",
+                         "Description":  "Articolo della raccolta Attacking common services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-common-services/attacking-rdp",
+                         "LocalFile":  "articles/attacking-common-services-attacking-rdp.html",
+                         "LastMod":  "2025-04-03T07:39:26.840Z",
+                         "LastModPretty":  "03 apr 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Pivoting with RDP",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Articolo della raccolta Pivoting.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/pivoting-with-rdp",
+                         "LocalFile":  "articles/pivoting-pivoting-with-rdp.html",
+                         "LastMod":  "2025-03-05T08:44:52.098Z",
+                         "LastModPretty":  "05 mar 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Pivoting Chisel",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Articolo della raccolta Pivoting.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/pivoting-chisel",
+                         "LocalFile":  "articles/pivoting-pivoting-chisel.html",
+                         "LastMod":  "2025-02-28T10:22:15.511Z",
+                         "LastModPretty":  "28 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Icmp Tunneling",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Articolo della raccolta Pivoting.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/icmp-tunneling",
+                         "LocalFile":  "articles/pivoting-icmp-tunneling.html",
+                         "LastMod":  "2025-02-28T09:06:53.129Z",
+                         "LastModPretty":  "28 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "DNS Tunneling",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Articolo della raccolta Pivoting.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/dns-tunneling",
+                         "LocalFile":  "articles/pivoting-dns-tunneling.html",
+                         "LastMod":  "2025-02-25T11:48:32.796Z",
+                         "LastModPretty":  "25 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Pivoting with other tools",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Plink, short for PuTTY Link, is a Windows command-line SSH tool that comes as a part of the PuTTY package when installed. Similar to SSH, Plink can also be used to create dynamic port forwards and SOC",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/pivoting-with-other-tools",
+                         "LocalFile":  "articles/pivoting-pivoting-with-other-tools.html",
+                         "LastMod":  "2025-02-24T13:32:05.267Z",
+                         "LastModPretty":  "24 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Pivoting with Socat",
+                         "Category":  "Pivoting",
+                         "CategoryFile":  "pivoting.html",
+                         "Description":  "Socat is a bidirectional relay tool that can create pipe sockets between 2 independent network channels without needing to use SSH tunneling. It acts as a redirector that can listen on one host and po",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/pivoting/pivoting-with-socat",
+                         "LocalFile":  "articles/pivoting-pivoting-with-socat.html",
+                         "LastMod":  "2025-02-18T14:57:20.966Z",
+                         "LastModPretty":  "18 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "File Transfers Method on Windows",
+                         "Category":  "File transfers",
+                         "CategoryFile":  "file-transfers.html",
+                         "Description":  "Articolo della raccolta File transfers.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/file-transfers/file-transfers-method-on-windows",
+                         "LocalFile":  "articles/file-transfers-file-transfers-method-on-windows.html",
+                         "LastMod":  "2025-02-06T16:12:37.602Z",
+                         "LastModPretty":  "06 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "File transfers Method on Linux",
+                         "Category":  "File transfers",
+                         "CategoryFile":  "file-transfers.html",
+                         "Description":  "Articolo della raccolta File transfers.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/file-transfers/file-transfers-method-on-linux",
+                         "LocalFile":  "articles/file-transfers-file-transfers-method-on-linux.html",
+                         "LastMod":  "2025-02-06T11:13:46.386Z",
+                         "LastModPretty":  "06 feb 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Weak Access Controll",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "Articolo della raccolta Enumerating Windows.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/weak-access-controll",
+                         "LocalFile":  "articles/enumerating-windows-weak-access-controll.html",
+                         "LastMod":  "2025-01-23T16:16:24.198Z",
+                         "LastModPretty":  "23 gen 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Pillaging and Living off the Land",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "Articolo della raccolta Enumerating Windows.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/pillaging-and-living-off-the-land",
+                         "LocalFile":  "articles/enumerating-windows-pillaging-and-living-off-the-land.html",
+                         "LastMod":  "2025-01-23T15:58:10.780Z",
+                         "LastModPretty":  "23 gen 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Windows Builtin Groups",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "In this page you\u0027ll find special built-in groups present inside active directory and how to exploit some vulnerabilities.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/windows-builtin-groups",
+                         "LocalFile":  "articles/enumerating-windows-windows-builtin-groups.html",
+                         "LastMod":  "2025-01-18T15:19:48.023Z",
+                         "LastModPretty":  "18 gen 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Crackmap",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/crackmap",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-crackmap.html",
+                         "LastMod":  "2025-01-17T20:32:19.894Z",
+                         "LastModPretty":  "17 gen 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "UAC",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "This page describes how UAC works in Windows.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/uac",
+                         "LocalFile":  "articles/enumerating-windows-uac.html",
+                         "LastMod":  "2025-01-07T12:48:07.107Z",
+                         "LastModPretty":  "07 gen 2025",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Vulnerable Services and Reverse Shell",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "This page shows what we should do when we are inside a new Windows Machine",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/vulnerable-services-and-reverse-shell",
+                         "LocalFile":  "articles/enumerating-windows-vulnerable-services-and-reverse-shell.html",
+                         "LastMod":  "2024-12-28T11:48:08.309Z",
+                         "LastModPretty":  "28 dic 2024",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Windows Privileges ",
+                         "Category":  "Enumerating Windows",
+                         "CategoryFile":  "enumerating-windows.html",
+                         "Description":  "This policy setting determines which programs are allowed to impersonate a user or another specified account and act on behalf of the user",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/enumerating-windows/windows-privileges",
+                         "LocalFile":  "articles/enumerating-windows-windows-privileges.html",
+                         "LastMod":  "2024-12-27T12:01:18.675Z",
+                         "LastModPretty":  "27 dic 2024",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Kerberoasting",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Attacco Kerberoasting.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/kerberoasting",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-kerberoasting.html",
+                         "LastMod":  "2024-11-23T08:16:00.956Z",
+                         "LastModPretty":  "23 nov 2024",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Passowrd Spraying Windows",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Password spraying in Windows Environment",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/passowrd-spraying-windows",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-passowrd-spraying-windows.html",
+                         "LastMod":  "2024-08-21T10:42:54.448Z",
+                         "LastModPretty":  "21 ago 2024",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "Password Sprying in Linux",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/password-sprying-in-linux",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-password-sprying-in-linux.html",
+                         "LastMod":  "2024-08-20T13:58:30.296Z",
+                         "LastModPretty":  "20 ago 2024",
+                         "Subcategory":  ""
+                     },
+                     {
+                         "Title":  "LLMNR Attack in Linux",
+                         "Category":  "Attacking Active Directory and Windows Services",
+                         "CategoryFile":  "attacking-active-directory-and-windows-services.html",
+                         "Description":  "Articolo della raccolta Attacking Active Directory and Windows Services.",
+                         "Url":  "https://andreazac97s-personal-organizati.gitbook.io/red-team-book/attacking-active-directory-and-windows-services/llmnr-attack-in-linux",
+                         "LocalFile":  "articles/attacking-active-directory-and-windows-services-llmnr-attack-in-linux.html",
+                         "LastMod":  "2024-08-10T09:40:16.329Z",
+                         "LastModPretty":  "10 ago 2024",
+                         "Subcategory":  ""
+                     }
+                 ]
+}

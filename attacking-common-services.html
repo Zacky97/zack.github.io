@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attacking common services | Red Surface</title>
+  <meta name="description" content="To be successful at attacking a service, we need to know its purpose, how to interact with it, what tools we can use, and what we can do with it. This section will focus on common services and how we" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head><body data-page="research">
+  <div class="cursor-dot"></div>
+  <div class="cursor-blade"></div>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">Red Surface</a>
+      <nav class="site-nav">
+        <a href="research.html" class="active">Research</a>
+        <a href="casefiles.html">Attack Paths</a>
+      </nav>
+    </header>
+    <main class="inner-page">
+      <section class="page-hero reveal">
+        <p class="eyebrow">Category</p>
+        <h1>Attacking common services</h1>
+        <p class="lede">To be successful at attacking a service, we need to know its purpose, how to interact with it, what tools we can use, and what we can do with it. This section will focus on common services and how we</p>
+      </section>
+            <section class="article-shell reveal category-intro-shell">
+        <article class="prose-card prose-card-wide">
+          <div class="prose"><h1>Attacking common services</h1>
+<h2>Interacting with SMB</h2>
+<pre class="prose-code"><code class="language-sh">dir \\192.168.1.10\Prova
+
+02/23/2022  11:35 AM    &lt;DIR&gt;          Contracts
+               0 File(s)          4,096 bytes
+               1 Dir(s)  15,207,469,056 bytes free</code></pre>
+<pre class="prose-code"><code class="language-sh">C:\htb&gt; net use n: \\192.168.220.129\Finance
+
+The command completed successfully.</code></pre>
+<p>Questo comando mappa la share Finance sulla unit&#224; N.</p>
+<p><strong>Windows CMD - DIR</strong></p>
+<pre class="prose-code"><code class="language-sh">C:\htb&gt; dir n: /a-d /s /b | find /c &quot;:\&quot;
+
+29302</code></pre>
+<p>We found 29,302 files. Let&#39;s walk through the command:</p>
+<p>Ora ti spiego la sintassi:</p>
+<p>Esempio pratico:</p>
+<pre class="prose-code"><code class="language-*">N:\file1.txt
+N:\cartella1\file2.doc
+N:\cartella1\sottocartella\
+N:\cartella2\file3.pdf</code></pre>
+<p>Come puoi vedere usando il comando precedente abbiamo elencato quattro possibili percorsi, la sintassi &#232; la seguente:</p>
+<ul><li>n:: Specifica l’unit&#224; N: come punto di partenza.</li><li>/a-d: Esclude le directory dall’elenco e mostra solo i file. Quindi, la sottocartella N:\cartella1\sottocartella\ (che &#232; una directory, non un file) non viene inclusa nell’output.</li><li>/s: Cerca ricorsivamente in tutte le sottocartelle, ma solo per trovare file, non per contare le cartelle.</li><li>/b: Restituisce i percorsi completi dei file, uno per riga.</li></ul>
+<p>Quindi siccome /a-d esclude le directory la /sottocartella\ non verr&#224; contata ed il risultato delle righe fornite sar&#224; uguale a 3.</p>
+<h3>Altri comandi interessanti</h3>
+<pre class="prose-code"><code class="language-sh">C:\htb&gt;dir n:\*cred* /s /b
+
+n:\Contracts\private\credentials.txt
+
+
+C:\htb&gt;dir n:\*secret* /s /b
+
+n:\Contracts\private\secret.txt</code></pre>
+<p><strong>Windows CMD - Findstr</strong></p>
+<pre class="prose-code"><code class="language-cmd-session">c:\htb&gt;findstr /s /i cred n:\*.*
+
+n:\Contracts\private\secret.txt:file with all credentials
+n:\Contracts\private\credentials.txt:admin:SecureCredentials!</code></pre>
+<p>Questo comando &#232; simile al grep di Linux ed &#232; usato per cercare stringhe di testo nei file.</p>
+<p>Il comando /s come abbiamo gi&#224; detto specifica che la ricerca deve essere ricorsiva andando a vedere anche nelle sottocartelle, /i rende la ricerca insensitive e quindi possiamo cercare tutte le varie combinazioni della parola Cred.</p>
+<p>n:\<em>.</em>: Specifica dove cercare. Qui indica tutti i file (<em>.\</em> significa qualsiasi nome e qualsiasi estensione) nell’unit&#224; N:, incluse le sottocartelle grazie a /s.</p>
+<p><strong>Windows PowerShell</strong></p>
+<pre class="prose-code"><code class="language-powershell">PS C:\htb&gt; Get-ChildItem \\192.168.220.129\Finance\
+
+    Directory: \\192.168.220.129\Finance
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         2/23/2022   3:27 PM                Contracts</code></pre>
+<p><strong>Windows PowerShell - PSCredential Object</strong></p>
+<pre class="prose-code"><code class="language-powershell">PS C:\htb&gt; $username = &#39;plaintext&#39;
+PS C:\htb&gt; $password = &#39;Password123&#39;
+PS C:\htb&gt; $secpassword = ConvertTo-SecureString $password -AsPlainText -Force
+PS C:\htb&gt; $cred = New-Object System.Management.Automation.PSCredential $username, $secpassword
+PS C:\htb&gt; New-PSDrive -Name &quot;N&quot; -Root &quot;\\192.168.220.129\Finance&quot; -PSProvider &quot;FileSystem&quot; -Credential $cred
+
+Name           Used (GB)     Free (GB) Provider      Root                                                              CurrentLocation
+----           ---------     --------- --------      ----                                                              ---------------
+N                                      FileSystem    \\192.168.220.129\Finance</code></pre>
+<p><strong>Windows PowerShell - GCI</strong></p>
+<pre class="prose-code"><code class="language-powershell">PS C:\htb&gt; N:
+PS N:\&gt; (Get-ChildItem -File -Recurse | Measure-Object).Count
+
+29302</code></pre>
+<p>Il comando che vedi serve a contare i file che ci sono nel path.</p>
+<pre class="prose-code"><code class="language-powershell">PS C:\htb&gt; Get-ChildItem -Recurse -Path N:\ -Include *cred* -File
+
+    Directory: N:\Contracts\private
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         2/23/2022   4:36 PM             25 credentials.txt</code></pre>
+<p>Questo comando serve a cercare file specifici all&#39;interno di tutte le sotto directory.</p>
+<p>The <code>Select-String</code> cmdlet uses regular expression matching to search for text patterns in input strings and files. We can use <code>Select-String</code> similar to <code>grep</code> in UNIX or <code>findstr.exe</code> in Windows.</p>
+<p><strong>Windows PowerShell - Select-String</strong></p>
+<p>Interacting with Common Services</p>
+<pre class="prose-code"><code class="language-powershell-session">PS C:\htb&gt; Get-ChildItem -Recurse -Path N:\ | Select-String &quot;cred&quot; -List
+
+N:\Contracts\private\secret.txt:1:file with all credentials
+N:\Contracts\private\credentials.txt:1:admin:SecureCredentials!</code></pre>
+<p>Questo comando &#232; molto simile al precedente inoltre Select-string &#232;  molto simile al grep ed al findstr.exe usato in precendenza.</p>
+<h2>Common services in Linux</h2>
+<p><strong>Linux - Mount</strong></p>
+<pre class="prose-code"><code class="language-bash">Zaccaria@htb[/htb]$ sudo mkdir /mnt/Finance
+Zaccaria@htb[/htb]$ sudo mount -t cifs -o username=plaintext,password=Password123,domain=. //192.168.220.129/Finance /mnt/Finance</code></pre>
+<pre class="prose-code"><code class="language-bash">Zaccaria@htb[/htb]$ mount -t cifs //192.168.220.129/Finance /mnt/Finance -o credentials=/path/credentialfile</code></pre>
+<p><strong>Linux - Find</strong></p>
+<p>Interacting with Common Services</p>
+<pre class="prose-code"><code class="language-bash">Zaccaria@htb[/htb]$ find /mnt/Finance/ -name *cred*
+
+/mnt/Finance/Contracts/private/credentials.txt</code></pre>
+<p>Next, let&#39;s find files that contain the string <code>cred</code>:</p>
+<p>Interacting with Common Services</p>
+<pre class="prose-code"><code class="language-bash">Zaccaria@htb[/htb]$ grep -rn /mnt/Finance/ -ie cred
+
+/mnt/Finance/Contracts/private/credentials.txt:1:admin:SecureCredentials!
+/mnt/Finance/Contracts/private/secret.txt:1:file with all credentials</code></pre>
+<p><strong>MySQL</strong></p>
+<p>To interact with <a href="https://en.wikipedia.org/wiki/MySQL" target="_blank" rel="noreferrer">MySQL</a>, we can use MySQL binaries for Linux (<code>mysql</code>) or Windows (<code>mysql.exe</code>). MySQL comes pre-installed on some Linux distributions, but we can install MySQL binaries for Linux or Windows using this <a href="https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-installing" target="_blank" rel="noreferrer">guide</a>. Start an interactive SQL Session using Linux:</p>
+<p><strong>Linux - MySQL</strong></p>
+<p>Interacting with Common Services</p>
+<pre class="prose-code"><code class="language-sh">Zaccaria@htb[/htb]$ mysql -u username -pPassword123 -h 10.129.20.13</code></pre>
+<p>We can easily start an interactive SQL Session using Windows:</p>
+<p><strong>Windows - MySQL</strong></p>
+<p>Interacting with Common Services</p>
+<pre class="prose-code"><code class="language-sh">C:\htb&gt; mysql.exe -u username -pPassword123 -h 10.129.20.13</code></pre></div>
+        </article>
+      </section>
+      <section class="split-panel reveal">
+        <div>
+          <p class="section-kicker">Collection</p>
+          <h2>10 articoli raccolti in una singola traccia tecnica.</h2>
+        </div>
+        <div class="highlight-list-block">
+          <p class="section-kicker">Ultimi aggiornati</p>
+          <ul class="highlight-list"><li><a href="articles/attacking-common-services-password-attack-linux.html">Password Attack Linux</a><span>29 set 2025</span></li><li><a href="articles/attacking-common-services-attacking-smb.html">Attacking SMB</a><span>22 ago 2025</span></li><li><a href="articles/attacking-common-services-password-attack-windows.html">Password Attack Windows</a><span>13 mag 2025</span></li></ul>
+        </div>
+      </section>
+      <section class="article-grid">
+        <article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>29 set 2025</span></div>
+  <h3>Password Attack Linux</h3>
+  <p>Hunting for credentials is one of the first steps once we have access to the system.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-password-attack-linux.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>22 ago 2025</span></div>
+  <h3>Attacking SMB</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-attacking-smb.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>13 mag 2025</span></div>
+  <h3>Password Attack Windows</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-password-attack-windows.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>01 mag 2025</span></div>
+  <h3>PTH Linux</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-pth-linux.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>28 apr 2025</span></div>
+  <h3>PTH Windows</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-pth-windows.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>26 apr 2025</span></div>
+  <h3>Pass the Hash</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-pass-the-hash.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>10 apr 2025</span></div>
+  <h3>Attacking SQL</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-attacking-sql.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>10 apr 2025</span></div>
+  <h3>Attacking Email Server</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-attacking-email-server.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>04 apr 2025</span></div>
+  <h3>Attacking DNS</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-attacking-dns.html">Apri articolo</a>
+  </div>
+</article>
+<article class="article-card reveal">
+  <div class="article-meta"><span>Attacking common services</span><span>03 apr 2025</span></div>
+  <h3>Attacking RDP</h3>
+  <p>Articolo della raccolta Attacking common services.</p>
+  <div class="card-actions compact">
+    <a class="button secondary magnetic" href="articles/attacking-common-services-attacking-rdp.html">Apri articolo</a>
+  </div>
+</article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

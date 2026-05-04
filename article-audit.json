@@ -1,0 +1,303 @@
+﻿[
+    {
+        "title":  "Password Attack Linux",
+        "localFile":  "articles/attacking-common-services-password-attack-linux.html",
+        "sourceLength":  9376,
+        "parsedTextLength":  8748,
+        "status":  "ok"
+    },
+    {
+        "title":  "Enumerating Defender and others",
+        "localFile":  "articles/enumerating-windows-enumerating-defender-and-others.html",
+        "sourceLength":  10093,
+        "parsedTextLength":  7855,
+        "status":  "ok"
+    },
+    {
+        "title":  "File Upload",
+        "localFile":  "articles/web-app-attack-file-upload.html",
+        "sourceLength":  11074,
+        "parsedTextLength":  10569,
+        "status":  "ok"
+    },
+    {
+        "title":  "Attacking SMB",
+        "localFile":  "articles/attacking-common-services-attacking-smb.html",
+        "sourceLength":  13477,
+        "parsedTextLength":  10766,
+        "status":  "ok"
+    },
+    {
+        "title":  "SqlMap",
+        "localFile":  "articles/web-app-attack-sqlmap.html",
+        "sourceLength":  1610,
+        "parsedTextLength":  847,
+        "status":  "ok"
+    },
+    {
+        "title":  "Windows AlternateAuthentication",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-windows-alternateauthentication.html",
+        "sourceLength":  4097,
+        "parsedTextLength":  2887,
+        "status":  "ok"
+    },
+    {
+        "title":  "Windows Lateral Movement",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-windows-lateral-movement.html",
+        "sourceLength":  2202,
+        "parsedTextLength":  1234,
+        "status":  "ok"
+    },
+    {
+        "title":  "Bloodhound",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-bloodhound.html",
+        "sourceLength":  3856,
+        "parsedTextLength":  2914,
+        "status":  "ok"
+    },
+    {
+        "title":  "Enumerating Active Directory",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-enumerating-active-directory.html",
+        "sourceLength":  10355,
+        "parsedTextLength":  8180,
+        "status":  "ok"
+    },
+    {
+        "title":  "Credential Hunting",
+        "localFile":  "articles/enumerating-windows-credential-hunting.html",
+        "sourceLength":  9977,
+        "parsedTextLength":  8510,
+        "status":  "ok"
+    },
+    {
+        "title":  "LDAP Pass-back Attack",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-ldap-pass-back-attack.html",
+        "sourceLength":  5215,
+        "parsedTextLength":  4252,
+        "status":  "ok"
+    },
+    {
+        "title":  "API",
+        "localFile":  "articles/web-app-attack-api.html",
+        "sourceLength":  10688,
+        "parsedTextLength":  10369,
+        "status":  "ok"
+    },
+    {
+        "title":  "How to exploit race conditions",
+        "localFile":  "articles/web-app-attack-how-to-exploit-race-conditions.html",
+        "sourceLength":  2403,
+        "parsedTextLength":  1659,
+        "status":  "ok"
+    },
+    {
+        "title":  "Web App enumeration",
+        "localFile":  "articles/web-app-attack-web-app-enumeration.html",
+        "sourceLength":  3233,
+        "parsedTextLength":  2348,
+        "status":  "ok"
+    },
+    {
+        "title":  "Local File Disclosure and Content Discovery",
+        "localFile":  "articles/web-app-attack-local-file-disclosure-and-content-discovery.html",
+        "sourceLength":  3761,
+        "parsedTextLength":  3062,
+        "status":  "ok"
+    },
+    {
+        "title":  "Bypassing Basic Authentication",
+        "localFile":  "articles/web-app-attack-bypassing-basic-authentication.html",
+        "sourceLength":  2163,
+        "parsedTextLength":  1330,
+        "status":  "ok"
+    },
+    {
+        "title":  "Password Attack Windows",
+        "localFile":  "articles/attacking-common-services-password-attack-windows.html",
+        "sourceLength":  13957,
+        "parsedTextLength":  11844,
+        "status":  "ok"
+    },
+    {
+        "title":  "PTH Linux",
+        "localFile":  "articles/attacking-common-services-pth-linux.html",
+        "sourceLength":  5342,
+        "parsedTextLength":  3963,
+        "status":  "ok"
+    },
+    {
+        "title":  "PTH Windows",
+        "localFile":  "articles/attacking-common-services-pth-windows.html",
+        "sourceLength":  11692,
+        "parsedTextLength":  9733,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pass the Hash",
+        "localFile":  "articles/attacking-common-services-pass-the-hash.html",
+        "sourceLength":  4879,
+        "parsedTextLength":  3911,
+        "status":  "ok"
+    },
+    {
+        "title":  "Attacking SQL",
+        "localFile":  "articles/attacking-common-services-attacking-sql.html",
+        "sourceLength":  9425,
+        "parsedTextLength":  8051,
+        "status":  "ok"
+    },
+    {
+        "title":  "Attacking Email Server",
+        "localFile":  "articles/attacking-common-services-attacking-email-server.html",
+        "sourceLength":  15936,
+        "parsedTextLength":  14068,
+        "status":  "ok"
+    },
+    {
+        "title":  "Attacking DNS",
+        "localFile":  "articles/attacking-common-services-attacking-dns.html",
+        "sourceLength":  6925,
+        "parsedTextLength":  5577,
+        "status":  "ok"
+    },
+    {
+        "title":  "Attacking RDP",
+        "localFile":  "articles/attacking-common-services-attacking-rdp.html",
+        "sourceLength":  4182,
+        "parsedTextLength":  3234,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pivoting with RDP",
+        "localFile":  "articles/pivoting-pivoting-with-rdp.html",
+        "sourceLength":  2567,
+        "parsedTextLength":  1749,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pivoting Chisel",
+        "localFile":  "articles/pivoting-pivoting-chisel.html",
+        "sourceLength":  4992,
+        "parsedTextLength":  3870,
+        "status":  "ok"
+    },
+    {
+        "title":  "Icmp Tunneling",
+        "localFile":  "articles/pivoting-icmp-tunneling.html",
+        "sourceLength":  2482,
+        "parsedTextLength":  1582,
+        "status":  "ok"
+    },
+    {
+        "title":  "DNS Tunneling",
+        "localFile":  "articles/pivoting-dns-tunneling.html",
+        "sourceLength":  3806,
+        "parsedTextLength":  2841,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pivoting with other tools",
+        "localFile":  "articles/pivoting-pivoting-with-other-tools.html",
+        "sourceLength":  10815,
+        "parsedTextLength":  9716,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pivoting with Socat",
+        "localFile":  "articles/pivoting-pivoting-with-socat.html",
+        "sourceLength":  5528,
+        "parsedTextLength":  4627,
+        "status":  "ok"
+    },
+    {
+        "title":  "File Transfers Method on Windows",
+        "localFile":  "articles/file-transfers-file-transfers-method-on-windows.html",
+        "sourceLength":  16121,
+        "parsedTextLength":  14293,
+        "status":  "ok"
+    },
+    {
+        "title":  "File transfers Method on Linux",
+        "localFile":  "articles/file-transfers-file-transfers-method-on-linux.html",
+        "sourceLength":  14091,
+        "parsedTextLength":  12145,
+        "status":  "ok"
+    },
+    {
+        "title":  "Weak Access Controll",
+        "localFile":  "articles/enumerating-windows-weak-access-controll.html",
+        "sourceLength":  5436,
+        "parsedTextLength":  4270,
+        "status":  "ok"
+    },
+    {
+        "title":  "Pillaging and Living off the Land",
+        "localFile":  "articles/enumerating-windows-pillaging-and-living-off-the-land.html",
+        "sourceLength":  45050,
+        "parsedTextLength":  35850,
+        "status":  "ok"
+    },
+    {
+        "title":  "Windows Builtin Groups",
+        "localFile":  "articles/enumerating-windows-windows-builtin-groups.html",
+        "sourceLength":  14235,
+        "parsedTextLength":  11425,
+        "status":  "ok"
+    },
+    {
+        "title":  "Crackmap",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-crackmap.html",
+        "sourceLength":  8098,
+        "parsedTextLength":  5819,
+        "status":  "ok"
+    },
+    {
+        "title":  "UAC",
+        "localFile":  "articles/enumerating-windows-uac.html",
+        "sourceLength":  7268,
+        "parsedTextLength":  5972,
+        "status":  "ok"
+    },
+    {
+        "title":  "Vulnerable Services and Reverse Shell",
+        "localFile":  "articles/enumerating-windows-vulnerable-services-and-reverse-shell.html",
+        "sourceLength":  3728,
+        "parsedTextLength":  2589,
+        "status":  "ok"
+    },
+    {
+        "title":  "Windows Privileges ",
+        "localFile":  "articles/enumerating-windows-windows-privileges.html",
+        "sourceLength":  6647,
+        "parsedTextLength":  5401,
+        "status":  "ok"
+    },
+    {
+        "title":  "Kerberoasting",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-kerberoasting.html",
+        "sourceLength":  6110,
+        "parsedTextLength":  4340,
+        "status":  "ok"
+    },
+    {
+        "title":  "Passowrd Spraying Windows",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-passowrd-spraying-windows.html",
+        "sourceLength":  9294,
+        "parsedTextLength":  6445,
+        "status":  "ok"
+    },
+    {
+        "title":  "Password Sprying in Linux",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-password-sprying-in-linux.html",
+        "sourceLength":  11408,
+        "parsedTextLength":  9272,
+        "status":  "ok"
+    },
+    {
+        "title":  "LLMNR Attack in Linux",
+        "localFile":  "articles/attacking-active-directory-and-windows-services-llmnr-attack-in-linux.html",
+        "sourceLength":  4850,
+        "parsedTextLength":  3745,
+        "status":  "ok"
+    }
+]
